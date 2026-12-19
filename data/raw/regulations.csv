@@ -1,0 +1,28 @@
+season,era_id,era_nome,ano_mudanca,tipo_mudanca,epoca_na_era
+2000,0,Pre-2009 (V10/V8),False,,1
+2001,0,Pre-2009 (V10/V8),False,,2
+2002,0,Pre-2009 (V10/V8),False,,3
+2003,0,Pre-2009 (V10/V8),False,,4
+2004,0,Pre-2009 (V10/V8),False,,5
+2005,0,Pre-2009 (V10/V8),False,,6
+2006,0,Pre-2009 (V10/V8),False,,7
+2007,0,Pre-2009 (V10/V8),False,,8
+2008,0,Pre-2009 (V10/V8),False,,9
+2009,1,2009 Aero,True,aerodinamica,1
+2010,1,2009 Aero,False,,2
+2011,1,2009 Aero,False,,3
+2012,1,2009 Aero,False,,4
+2013,1,2009 Aero,False,,5
+2014,2,2014 Hybrid,True,motor,1
+2015,2,2014 Hybrid,False,,2
+2016,2,2014 Hybrid,False,,3
+2017,3,2017 Aero,True,aerodinamica,1
+2018,3,2017 Aero,False,,2
+2019,3,2017 Aero,False,,3
+2020,3,2017 Aero,False,,4
+2021,3,2017 Aero,False,,5
+2022,4,2022 Ground effect,True,aerodinamica,1
+2023,4,2022 Ground effect,False,,2
+2024,4,2022 Ground effect,False,,3
+2025,4,2022 Ground effect,False,,4
+2026,5,2026 New rules,True,motor e chassis,1

@@ -1,0 +1,18 @@
+# Ambiente Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# PyCharm
+.idea/
+
+# JSON brutos da API (regeneráveis com src/extract_jolpica.py)
+data/raw/json/*.json
+
+# Power BI (ficheiros temporários)
+~$*.pbix
+
+# Material antigo e versões descartadas (não publicar)
+Referencia_Antiga/
+dashboard/fundos/_pt/
