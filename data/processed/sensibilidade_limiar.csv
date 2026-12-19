@@ -1,16 +1,16 @@
-era_id,era_nome,epocas_ate_dominio,primeira_equipa_dominante,epoca_dominio,limiar
-1,2009 Aero,3.0,Red Bull,2011.0,>= 0.55
-2,2014 Hybrid,1.0,Mercedes,2014.0,>= 0.55
-3,2017 Aero,1.0,Mercedes,2017.0,>= 0.55
-4,2022 Ground effect,1.0,Red Bull,2022.0,>= 0.55
-5,2026 New rules,1.0,Mercedes,2026.0,>= 0.55
-1,2009 Aero,3.0,Red Bull,2011.0,> 0.60
-2,2014 Hybrid,1.0,Mercedes,2014.0,> 0.60
-3,2017 Aero,3.0,Mercedes,2019.0,> 0.60
-4,2022 Ground effect,1.0,Red Bull,2022.0,> 0.60
-5,2026 New rules,,,,> 0.60
-1,2009 Aero,5.0,Red Bull,2013.0,>= 0.65
-2,2014 Hybrid,1.0,Mercedes,2014.0,>= 0.65
-3,2017 Aero,3.0,Mercedes,2019.0,>= 0.65
-4,2022 Ground effect,1.0,Red Bull,2022.0,>= 0.65
-5,2026 New rules,,,,>= 0.65
+era_id,era_nome,epocas_ate_dominio,primeira_equipa_dominante,epoca_dominio,limiar,limiar_ordem
+1,2009 Aero,3.0,Red Bull,2011.0,≥ 55% wins,0
+2,2014 Hybrid,1.0,Mercedes,2014.0,≥ 55% wins,0
+3,2017 Aero,1.0,Mercedes,2017.0,≥ 55% wins,0
+4,2022 Ground effect,1.0,Red Bull,2022.0,≥ 55% wins,0
+5,2026 New rules,1.0,Mercedes,2026.0,≥ 55% wins,0
+1,2009 Aero,3.0,Red Bull,2011.0,> 60% wins,1
+2,2014 Hybrid,1.0,Mercedes,2014.0,> 60% wins,1
+3,2017 Aero,3.0,Mercedes,2019.0,> 60% wins,1
+4,2022 Ground effect,1.0,Red Bull,2022.0,> 60% wins,1
+5,2026 New rules,,,,> 60% wins,1
+1,2009 Aero,5.0,Red Bull,2013.0,≥ 65% wins,2
+2,2014 Hybrid,1.0,Mercedes,2014.0,≥ 65% wins,2
+3,2017 Aero,3.0,Mercedes,2019.0,≥ 65% wins,2
+4,2022 Ground effect,1.0,Red Bull,2022.0,≥ 65% wins,2
+5,2026 New rules,,,,≥ 65% wins,2
