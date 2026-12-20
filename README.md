@@ -41,7 +41,7 @@ python -m venv .venv
 pip install -r requirements.txt
 python src/extract_jolpica.py     # optional: raw CSVs are already in data/raw
 ```
-Then run `notebooks/02_metricas.ipynb` and `notebooks/03_analise.ipynb`, and open `dashboard/projeto_f1.pbix`.
+Then run `notebooks/02_metricas.ipynb` and `notebooks/03_analise.ipynb`, and open `dashboard/f1_regulations_dashboard.pbix`.
 
 **Tools:** Python (requests, pandas) · Jupyter · Power BI
 
