@@ -15,3 +15,5 @@
 | 2026-12-18 | Nova métrica `entropia_norm` = entropia ÷ log2(nº de equipas na grelha), escala 0–1 | Comparável entre épocas com grelhas diferentes; boa para cartões no Power BI |
 | 2026-12-18 | Limiar de domínio mantém-se > 0,6, com análise de sensibilidade (≥ 0,55 e ≥ 0,65) | 2017 (0,600) e 2026 (0,565) são casos-limite; a resposta à P2 depende do limiar |
 | 2026-12-18 | Antes vs depois calculado com 1 e com 2 épocas | Reduz a regressão à média (ex.: 2016 extremo inflaciona a melhoria de 2017) |
+| 2026-12-22 | Mensagem principal: as mudanças trocam muitas vezes quem lidera, mas não equilibram de forma fiável (antes: "raramente") | Com janela de 2 épocas o equilíbrio subiu em 3 de 5 mudanças, embora pouco em 2009 e 2026 |
+| 2026-12-22 | Comparar a troca de líder com os anos sem mudança: 3/5 (60%) contra 5/21 (24%) | O "3 em 5" precisava de uma base de comparação |
