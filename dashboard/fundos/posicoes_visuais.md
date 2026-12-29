@@ -38,3 +38,17 @@ Em cada visual: **Efeitos → Plano de fundo: Desligado** e **Borda visual: Desl
 | 03 Engine vs aero | KPI aero | 525 | 180 | 435 | 140 |
 | 03 Engine vs aero | Q3 chart | 60 | 380 | 900 | 620 |
 | 03 Engine vs aero | Q4 2026 vs 2014 | 990 | 180 | 870 | 820 |
+
+## Páginas 4 e 5 e navegação (tela 1920 × 1080)
+
+| Página | Visual | X | Y | Largura | Altura |
+|---|---|---|---|---|---|
+| Todas | Navegador de páginas (5 botões) | 745 | 36 | 690 | 46 |
+| 04 Teams | KPI 1 | 60 | 180 | 580 | 140 |
+| 04 Teams | KPI 2 | 670 | 180 | 580 | 140 |
+| 04 Teams | KPI 3 | 1280 | 180 | 580 | 140 |
+| 04 Teams | QA · How much did the grid move? | 60 | 380 | 1060 | 620 |
+| 04 Teams | Winners and losers | 1150 | 380 | 710 | 620 |
+| 05 Experience | KPI 1 a 3 | iguais aos da página 4 | | | |
+| 05 Experience | QB · Does experience pay off more? | 60 | 380 | 800 | 620 |
+| 05 Experience | Team-mate head-to-heads | 890 | 380 | 970 | 620 |

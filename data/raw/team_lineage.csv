@@ -1,0 +1,41 @@
+constructor_id,team_root,root_name,nota
+bar,mercedes,Mercedes,BAR (1999-2005) > Honda (2006-2008) > Brawn (2009) > Mercedes (2010-)
+honda,mercedes,Mercedes,Comprada por Ross Brawn no fim de 2008
+brawn,mercedes,Mercedes,Comprada pela Mercedes no fim de 2009
+mercedes,mercedes,Mercedes,
+benetton,alpine,Alpine,Benetton > Renault > Lotus F1 > Renault > Alpine
+renault,alpine,Alpine,
+lotus_f1,alpine,Alpine,
+alpine,alpine,Alpine,
+jaguar,red_bull,Red Bull,Jaguar (ate 2004) > Red Bull (2005-)
+red_bull,red_bull,Red Bull,
+jordan,aston_martin,Aston Martin,Jordan > Midland > Spyker > Force India > Racing Point > Aston Martin
+mf1,aston_martin,Aston Martin,
+spyker_mf1,aston_martin,Aston Martin,
+spyker,aston_martin,Aston Martin,
+force_india,aston_martin,Aston Martin,
+racing_point,aston_martin,Aston Martin,
+aston_martin,aston_martin,Aston Martin,
+minardi,rb,Racing Bulls,Minardi > Toro Rosso > AlphaTauri > RB
+toro_rosso,rb,Racing Bulls,
+alphatauri,rb,Racing Bulls,
+rb,rb,Racing Bulls,
+sauber,audi,Audi,Sauber > BMW Sauber > Sauber > Alfa Romeo > Sauber > Audi
+bmw_sauber,audi,Audi,
+alfa,audi,Audi,
+audi,audi,Audi,
+lotus_racing,caterham,Caterham,Lotus Racing (2010-2011) > Caterham
+caterham,caterham,Caterham,
+virgin,manor,Manor,Virgin > Marussia > Manor
+marussia,manor,Manor,
+manor,manor,Manor,
+ferrari,ferrari,Ferrari,
+mclaren,mclaren,McLaren,
+williams,williams,Williams,
+haas,haas,Haas,
+toyota,toyota,Toyota,Saiu no fim de 2009
+arrows,arrows,Arrows,Saiu em 2002
+prost,prost,Prost,Saiu no fim de 2001
+super_aguri,super_aguri,Super Aguri,Saiu em 2008
+hrt,hrt,HRT,Saiu no fim de 2012
+cadillac,cadillac,Cadillac,Equipa nova em 2026

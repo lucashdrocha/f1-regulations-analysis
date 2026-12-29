@@ -1,0 +1,191 @@
+season,equipa,veterano,novato,gps_veterano,gps_novato,corridas,veterano_a_frente,diferenca_gps,veterano_pct,novo_regulamento,conta,dupla,quem_ganhou
+2009,BMW Sauber,Nick Heidfeld,Robert Kubica,151,40,12,7,111,0.5833333333333334,True,True,Heidfeld vs Kubica,Veteran
+2009,Brawn,Rubens Barrichello,Jenson Button,271,155,15,4,116,0.26666666666666666,True,True,Barrichello vs Button,Less experienced
+2009,Ferrari,Kimi Räikkönen,Felipe Massa,140,106,5,2,34,0.4,True,False,Räikkönen vs Massa,Less experienced
+2009,Force India,Giancarlo Fisichella,Adrian Sutil,214,35,9,6,179,0.6666666666666666,True,True,Fisichella vs Sutil,Veteran
+2009,McLaren,Lewis Hamilton,Heikki Kovalainen,35,35,10,7,0,0.7,True,False,Hamilton vs Kovalainen,Veteran
+2009,Red Bull,Mark Webber,Sebastian Vettel,123,26,12,6,97,0.5,True,True,Webber vs Vettel,Tie
+2009,Renault,Fernando Alonso,Nelson Piquet Jr.,123,18,7,6,105,0.8571428571428571,True,True,Alonso vs Piquet,Veteran
+2009,Toro Rosso,Sébastien Bourdais,Sébastien Buemi,18,0,5,2,18,0.4,True,False,Bourdais vs Buemi,Less experienced
+2009,Toyota,Jarno Trulli,Timo Glock,202,22,11,5,180,0.45454545454545453,True,True,Trulli vs Glock,Less experienced
+2009,Williams,Nico Rosberg,Kazuki Nakajima,53,19,13,11,34,0.8461538461538461,True,False,Rosberg vs Nakajima,Veteran
+2010,Ferrari,Fernando Alonso,Felipe Massa,140,116,17,13,24,0.7647058823529411,False,False,Alonso vs Massa,Veteran
+2010,Force India,Adrian Sutil,Vitantonio Liuzzi,52,44,10,6,8,0.6,False,False,Sutil vs Liuzzi,Veteran
+2010,HRT,Bruno Senna,Karun Chandhok,0,0,3,1,0,0.3333333333333333,False,False,Senna vs Chandhok,Less experienced
+2010,Lotus,Jarno Trulli,Heikki Kovalainen,219,52,7,1,167,0.14285714285714285,False,True,Trulli vs Kovalainen,Less experienced
+2010,McLaren,Jenson Button,Lewis Hamilton,172,52,14,4,120,0.2857142857142857,False,True,Button vs Hamilton,Less experienced
+2010,Mercedes,Michael Schumacher,Nico Rosberg,250,70,14,2,180,0.14285714285714285,False,True,Schumacher vs Rosberg,Less experienced
+2010,Red Bull,Mark Webber,Sebastian Vettel,140,43,15,5,97,0.3333333333333333,False,True,Webber vs Vettel,Less experienced
+2010,Renault,Robert Kubica,Vitaly Petrov,57,0,12,12,57,1.0,False,True,Kubica vs Petrov,Veteran
+2010,Sauber,Pedro de la Rosa,Kamui Kobayashi,72,2,5,1,70,0.2,False,True,Rosa vs Kobayashi,Less experienced
+2010,Toro Rosso,Sébastien Buemi,Jaime Alguersuari,17,8,12,6,9,0.5,False,False,Buemi vs Alguersuari,Tie
+2010,Virgin,Timo Glock,Lucas di Grassi,37,0,6,4,37,0.6666666666666666,False,False,Glock vs Grassi,Veteran
+2010,Williams,Rubens Barrichello,Nico Hülkenberg,288,0,14,9,288,0.6428571428571429,False,True,Barrichello vs Hülkenberg,Veteran
+2011,Ferrari,Fernando Alonso,Felipe Massa,159,135,15,13,24,0.8666666666666667,False,False,Alonso vs Massa,Veteran
+2011,Force India,Adrian Sutil,Paul di Resta,71,0,16,10,71,0.625,False,True,Sutil vs Resta,Veteran
+2011,HRT,Vitantonio Liuzzi,Daniel Ricciardo,63,0,5,1,63,0.2,False,True,Liuzzi vs Ricciardo,Less experienced
+2011,Lotus,Jarno Trulli,Heikki Kovalainen,238,71,11,3,167,0.2727272727272727,False,True,Trulli vs Kovalainen,Less experienced
+2011,McLaren,Jenson Button,Lewis Hamilton,191,71,14,7,120,0.5,False,True,Button vs Hamilton,Tie
+2011,Mercedes,Michael Schumacher,Nico Rosberg,269,89,13,6,180,0.46153846153846156,False,True,Schumacher vs Rosberg,Less experienced
+2011,Red Bull,Mark Webber,Sebastian Vettel,159,62,17,2,97,0.11764705882352941,False,True,Webber vs Vettel,Less experienced
+2011,Renault,Nick Heidfeld,Vitaly Petrov,173,19,7,5,154,0.7142857142857143,False,True,Heidfeld vs Petrov,Veteran
+2011,Sauber,Kamui Kobayashi,Sergio Pérez,21,0,11,7,21,0.6363636363636364,False,False,Kobayashi vs Pérez,Veteran
+2011,Toro Rosso,Sébastien Buemi,Jaime Alguersuari,36,27,12,6,9,0.5,False,False,Buemi vs Alguersuari,Tie
+2011,Virgin,Timo Glock,Jérôme d'Ambrosio,56,0,10,7,56,0.7,False,True,Glock vs d'Ambrosio,Veteran
+2011,Williams,Rubens Barrichello,Pastor Maldonado,307,0,12,7,307,0.5833333333333334,False,True,Barrichello vs Maldonado,Veteran
+2012,Caterham,Heikki Kovalainen,Vitaly Petrov,90,38,17,7,52,0.4117647058823529,False,True,Kovalainen vs Petrov,Less experienced
+2012,Ferrari,Fernando Alonso,Felipe Massa,178,154,17,17,24,1.0,False,False,Alonso vs Massa,Veteran
+2012,Force India,Nico Hülkenberg,Paul di Resta,19,19,17,10,0,0.5882352941176471,False,False,Hülkenberg vs Resta,Veteran
+2012,HRT,Pedro de la Rosa,Narain Karthikeyan,87,27,9,8,60,0.8888888888888888,False,True,Rosa vs Karthikeyan,Veteran
+2012,Lotus F1,Kimi Räikkönen,Romain Grosjean,157,7,12,10,150,0.8333333333333334,False,True,Räikkönen vs Grosjean,Veteran
+2012,Marussia,Timo Glock,Charles Pic,75,0,14,8,75,0.5714285714285714,False,True,Glock vs Pic,Veteran
+2012,McLaren,Jenson Button,Lewis Hamilton,210,90,13,4,120,0.3076923076923077,False,True,Button vs Hamilton,Less experienced
+2012,Mercedes,Michael Schumacher,Nico Rosberg,288,108,10,7,180,0.7,False,True,Schumacher vs Rosberg,Veteran
+2012,Red Bull,Mark Webber,Sebastian Vettel,178,81,17,6,97,0.35294117647058826,False,True,Webber vs Vettel,Less experienced
+2012,Sauber,Kamui Kobayashi,Sergio Pérez,40,18,10,4,22,0.4,False,False,Kobayashi vs Pérez,Less experienced
+2012,Toro Rosso,Daniel Ricciardo,Jean-Éric Vergne,11,0,15,8,11,0.5333333333333333,False,False,Ricciardo vs Vergne,Veteran
+2012,Williams,Bruno Senna,Pastor Maldonado,26,19,14,7,7,0.5,False,False,Senna vs Maldonado,Tie
+2013,Caterham,Charles Pic,Giedo van der Garde,20,0,13,9,20,0.6923076923076923,False,False,Pic vs Garde,Veteran
+2013,Ferrari,Fernando Alonso,Felipe Massa,198,174,16,15,24,0.9375,False,False,Alonso vs Massa,Veteran
+2013,Force India,Adrian Sutil,Paul di Resta,90,39,12,4,51,0.3333333333333333,False,True,Sutil vs Resta,Less experienced
+2013,Lotus F1,Kimi Räikkönen,Romain Grosjean,177,26,13,9,151,0.6923076923076923,False,True,Räikkönen vs Grosjean,Veteran
+2013,Marussia,Max Chilton,Jules Bianchi,0,0,16,2,0,0.125,False,False,Chilton vs Bianchi,Less experienced
+2013,McLaren,Jenson Button,Sergio Pérez,230,38,19,13,192,0.6842105263157895,False,True,Button vs Pérez,Veteran
+2013,Mercedes,Nico Rosberg,Lewis Hamilton,128,110,16,8,18,0.5,False,False,Rosberg vs Hamilton,Tie
+2013,Red Bull,Mark Webber,Sebastian Vettel,198,101,15,0,97,0.0,False,True,Webber vs Vettel,Less experienced
+2013,Sauber,Nico Hülkenberg,Esteban Gutiérrez,39,0,15,12,39,0.8,False,False,Hülkenberg vs Gutiérrez,Veteran
+2013,Toro Rosso,Daniel Ricciardo,Jean-Éric Vergne,31,20,12,7,11,0.5833333333333334,False,False,Ricciardo vs Vergne,Veteran
+2013,Williams,Pastor Maldonado,Valtteri Bottas,39,0,14,9,39,0.6428571428571429,False,False,Maldonado vs Bottas,Veteran
+2014,Caterham,Kamui Kobayashi,Marcus Ericsson,60,0,7,5,60,0.7142857142857143,True,True,Kobayashi vs Ericsson,Veteran
+2014,Ferrari,Fernando Alonso,Kimi Räikkönen,217,194,16,15,23,0.9375,True,False,Alonso vs Räikkönen,Veteran
+2014,Force India,Nico Hülkenberg,Sergio Pérez,58,57,15,8,1,0.5333333333333333,True,False,Hülkenberg vs Pérez,Veteran
+2014,Lotus F1,Pastor Maldonado,Romain Grosjean,58,45,10,5,13,0.5,True,False,Maldonado vs Grosjean,Tie
+2014,Marussia,Max Chilton,Jules Bianchi,19,19,11,3,0,0.2727272727272727,True,False,Chilton vs Bianchi,Less experienced
+2014,McLaren,Jenson Button,Kevin Magnussen,249,0,17,14,249,0.8235294117647058,True,True,Button vs Magnussen,Veteran
+2014,Mercedes,Nico Rosberg,Lewis Hamilton,147,129,14,4,18,0.2857142857142857,True,False,Rosberg vs Hamilton,Less experienced
+2014,Red Bull,Sebastian Vettel,Daniel Ricciardo,120,50,14,3,70,0.21428571428571427,True,True,Vettel vs Ricciardo,Less experienced
+2014,Sauber,Adrian Sutil,Esteban Gutiérrez,109,19,10,5,90,0.5,True,True,Sutil vs Gutiérrez,Tie
+2014,Toro Rosso,Jean-Éric Vergne,Daniil Kvyat,39,0,11,6,39,0.5454545454545454,True,False,Vergne vs Kvyat,Veteran
+2014,Williams,Felipe Massa,Valtteri Bottas,193,19,15,8,174,0.5333333333333333,True,True,Massa vs Bottas,Veteran
+2015,Ferrari,Kimi Räikkönen,Sebastian Vettel,213,139,14,4,74,0.2857142857142857,False,True,Räikkönen vs Vettel,Less experienced
+2015,Force India,Nico Hülkenberg,Sergio Pérez,77,76,13,7,1,0.5384615384615384,False,False,Hülkenberg vs Pérez,Veteran
+2015,Lotus F1,Pastor Maldonado,Romain Grosjean,77,64,7,2,13,0.2857142857142857,False,False,Maldonado vs Grosjean,Less experienced
+2015,Manor Marussia,Will Stevens,Roberto Merhi,1,0,10,5,1,0.5,False,False,Stevens vs Merhi,Tie
+2015,McLaren,Jenson Button,Fernando Alonso,268,236,9,5,32,0.5555555555555556,False,False,Button vs Alonso,Veteran
+2015,Mercedes,Nico Rosberg,Lewis Hamilton,166,148,17,6,18,0.35294117647058826,False,False,Rosberg vs Hamilton,Less experienced
+2015,Red Bull,Daniel Ricciardo,Daniil Kvyat,69,19,14,6,50,0.42857142857142855,False,True,Ricciardo vs Kvyat,Less experienced
+2015,Sauber,Marcus Ericsson,Felipe Nasr,16,0,13,5,16,0.38461538461538464,False,False,Ericsson vs Nasr,Less experienced
+2015,Toro Rosso,Max Verstappen,Carlos Sainz,0,0,10,5,0,0.5,False,False,Verstappen vs Sainz,Tie
+2015,Williams,Felipe Massa,Valtteri Bottas,212,38,15,8,174,0.5333333333333333,False,True,Massa vs Bottas,Veteran
+2016,Ferrari,Kimi Räikkönen,Sebastian Vettel,232,158,13,3,74,0.23076923076923078,False,True,Räikkönen vs Vettel,Less experienced
+2016,Force India,Nico Hülkenberg,Sergio Pérez,96,95,17,8,1,0.47058823529411764,False,False,Hülkenberg vs Pérez,Less experienced
+2016,Haas F1 Team,Romain Grosjean,Esteban Gutiérrez,83,38,13,6,45,0.46153846153846156,False,True,Grosjean vs Gutiérrez,Less experienced
+2016,Manor Marussia,Pascal Wehrlein,Rio Haryanto,0,0,8,8,0,1.0,False,False,Wehrlein vs Haryanto,Veteran
+2016,McLaren,Jenson Button,Fernando Alonso,287,254,12,5,33,0.4166666666666667,False,False,Button vs Alonso,Less experienced
+2016,Mercedes,Nico Rosberg,Lewis Hamilton,185,167,19,9,18,0.47368421052631576,False,False,Rosberg vs Hamilton,Less experienced
+2016,Red Bull,Daniel Ricciardo,Max Verstappen,88,19,15,8,69,0.5333333333333333,False,True,Ricciardo vs Verstappen,Veteran
+2016,Renault,Kevin Magnussen,Jolyon Palmer,20,0,12,6,20,0.5,False,False,Magnussen vs Palmer,Tie
+2016,Sauber,Marcus Ericsson,Felipe Nasr,35,19,13,9,16,0.6923076923076923,False,False,Ericsson vs Nasr,Veteran
+2016,Toro Rosso,Daniil Kvyat,Carlos Sainz,38,19,11,2,19,0.18181818181818182,False,False,Kvyat vs Sainz,Less experienced
+2016,Williams,Felipe Massa,Valtteri Bottas,231,57,16,7,174,0.4375,False,True,Massa vs Bottas,Less experienced
+2017,Ferrari,Kimi Räikkönen,Sebastian Vettel,253,179,16,2,74,0.125,True,True,Räikkönen vs Vettel,Less experienced
+2017,Force India,Sergio Pérez,Esteban Ocon,116,9,18,11,107,0.6111111111111112,True,True,Pérez vs Ocon,Veteran
+2017,Haas F1 Team,Romain Grosjean,Kevin Magnussen,104,41,13,6,63,0.46153846153846156,True,True,Grosjean vs Magnussen,Less experienced
+2017,McLaren,Fernando Alonso,Stoffel Vandoorne,274,1,7,5,273,0.7142857142857143,True,True,Alonso vs Vandoorne,Veteran
+2017,Mercedes,Lewis Hamilton,Valtteri Bottas,188,78,19,11,110,0.5789473684210527,True,True,Hamilton vs Bottas,Veteran
+2017,Red Bull,Daniel Ricciardo,Max Verstappen,109,40,7,2,69,0.2857142857142857,True,True,Ricciardo vs Verstappen,Less experienced
+2017,Renault,Nico Hülkenberg,Jolyon Palmer,117,21,8,5,96,0.625,True,True,Hülkenberg vs Palmer,Veteran
+2017,Sauber,Marcus Ericsson,Pascal Wehrlein,56,21,11,4,35,0.36363636363636365,True,False,Ericsson vs Wehrlein,Less experienced
+2017,Toro Rosso,Daniil Kvyat,Carlos Sainz,59,40,7,1,19,0.14285714285714285,True,False,Kvyat vs Sainz,Less experienced
+2017,Williams,Felipe Massa,Lance Stroll,252,0,13,9,252,0.6923076923076923,True,True,Massa vs Stroll,Veteran
+2018,Ferrari,Kimi Räikkönen,Sebastian Vettel,273,199,16,8,74,0.5,False,True,Räikkönen vs Vettel,Tie
+2018,Force India,Sergio Pérez,Esteban Ocon,136,29,14,5,107,0.35714285714285715,False,True,Pérez vs Ocon,Less experienced
+2018,Haas F1 Team,Romain Grosjean,Kevin Magnussen,124,61,14,7,63,0.5,False,True,Grosjean vs Magnussen,Tie
+2018,McLaren,Fernando Alonso,Stoffel Vandoorne,293,21,13,10,272,0.7692307692307693,False,True,Alonso vs Vandoorne,Veteran
+2018,Mercedes,Lewis Hamilton,Valtteri Bottas,208,98,19,16,110,0.8421052631578947,False,True,Hamilton vs Bottas,Veteran
+2018,Red Bull,Daniel Ricciardo,Max Verstappen,129,60,11,3,69,0.2727272727272727,False,True,Ricciardo vs Verstappen,Less experienced
+2018,Renault,Nico Hülkenberg,Carlos Sainz,137,60,12,8,77,0.6666666666666666,False,True,Hülkenberg vs Sainz,Veteran
+2018,Sauber,Marcus Ericsson,Charles Leclerc,76,0,12,3,76,0.25,False,True,Ericsson vs Leclerc,Less experienced
+2018,Toro Rosso,Pierre Gasly,Brendon Hartley,5,4,11,7,1,0.6363636363636364,False,False,Gasly vs Hartley,Veteran
+2018,Williams,Lance Stroll,Sergey Sirotkin,20,0,17,9,20,0.5294117647058824,False,False,Stroll vs Sirotkin,Veteran
+2019,Alfa Romeo,Kimi Räikkönen,Antonio Giovinazzi,294,2,18,16,292,0.8888888888888888,False,True,Räikkönen vs Giovinazzi,Veteran
+2019,Ferrari,Sebastian Vettel,Charles Leclerc,220,21,17,10,199,0.5882352941176471,False,True,Vettel vs Leclerc,Veteran
+2019,Haas F1 Team,Romain Grosjean,Kevin Magnussen,145,82,14,8,63,0.5714285714285714,False,True,Grosjean vs Magnussen,Veteran
+2019,McLaren,Carlos Sainz,Lando Norris,81,0,13,9,81,0.6923076923076923,False,True,Sainz vs Norris,Veteran
+2019,Mercedes,Lewis Hamilton,Valtteri Bottas,229,119,19,13,110,0.6842105263157895,False,True,Hamilton vs Bottas,Veteran
+2019,Racing Point,Sergio Pérez,Lance Stroll,157,41,17,14,116,0.8235294117647058,False,True,Pérez vs Stroll,Veteran
+2019,Red Bull,Max Verstappen,Pierre Gasly,81,26,11,10,55,0.9090909090909091,False,True,Verstappen vs Gasly,Veteran
+2019,Renault,Nico Hülkenberg,Daniel Ricciardo,158,150,14,4,8,0.2857142857142857,False,False,Hülkenberg vs Ricciardo,Less experienced
+2019,Toro Rosso,Daniil Kvyat,Alexander Albon,74,0,9,6,74,0.6666666666666666,False,True,Kvyat vs Albon,Veteran
+2019,Williams,Robert Kubica,George Russell,76,0,18,2,76,0.1111111111111111,False,True,Kubica vs Russell,Less experienced
+2020,Alfa Romeo,Kimi Räikkönen,Antonio Giovinazzi,315,23,13,9,292,0.6923076923076923,False,True,Räikkönen vs Giovinazzi,Veteran
+2020,AlphaTauri,Daniil Kvyat,Pierre Gasly,95,47,13,5,48,0.38461538461538464,False,True,Kvyat vs Gasly,Less experienced
+2020,Ferrari,Sebastian Vettel,Charles Leclerc,241,42,13,3,199,0.23076923076923078,False,True,Vettel vs Leclerc,Less experienced
+2020,Haas F1 Team,Romain Grosjean,Kevin Magnussen,166,103,7,2,63,0.2857142857142857,False,True,Grosjean vs Magnussen,Less experienced
+2020,McLaren,Carlos Sainz,Lando Norris,102,21,13,7,81,0.5384615384615384,False,True,Sainz vs Norris,Veteran
+2020,Mercedes,Lewis Hamilton,Valtteri Bottas,250,140,15,11,110,0.7333333333333333,False,True,Hamilton vs Bottas,Veteran
+2020,Racing Point,Sergio Pérez,Lance Stroll,178,62,8,4,116,0.5,False,True,Pérez vs Stroll,Tie
+2020,Red Bull,Max Verstappen,Alexander Albon,102,21,11,11,81,1.0,False,True,Verstappen vs Albon,Veteran
+2020,Renault,Daniel Ricciardo,Esteban Ocon,171,50,12,9,121,0.75,False,True,Ricciardo vs Ocon,Veteran
+2020,Williams,George Russell,Nicholas Latifi,21,0,10,8,21,0.8,False,False,Russell vs Latifi,Veteran
+2021,Alfa Romeo,Kimi Räikkönen,Antonio Giovinazzi,332,40,18,10,292,0.5555555555555556,False,True,Räikkönen vs Giovinazzi,Veteran
+2021,AlphaTauri,Pierre Gasly,Yuki Tsunoda,64,0,16,13,64,0.8125,False,True,Gasly vs Tsunoda,Veteran
+2021,Alpine F1 Team,Fernando Alonso,Esteban Ocon,314,67,18,9,247,0.5,False,True,Alonso vs Ocon,Tie
+2021,Aston Martin,Sebastian Vettel,Lance Stroll,258,78,17,7,180,0.4117647058823529,False,True,Vettel vs Stroll,Less experienced
+2021,Ferrari,Carlos Sainz,Charles Leclerc,119,59,20,6,60,0.3,False,True,Sainz vs Leclerc,Less experienced
+2021,Haas F1 Team,Nikita Mazepin,Mick Schumacher,0,0,14,3,0,0.21428571428571427,False,False,Mazepin vs Schumacher,Less experienced
+2021,McLaren,Daniel Ricciardo,Lando Norris,188,38,20,6,150,0.3,False,True,Ricciardo vs Norris,Less experienced
+2021,Mercedes,Lewis Hamilton,Valtteri Bottas,266,157,17,14,109,0.8235294117647058,False,True,Hamilton vs Bottas,Veteran
+2021,Red Bull,Sergio Pérez,Max Verstappen,193,119,17,0,74,0.0,False,True,Pérez vs Verstappen,Less experienced
+2021,Williams,George Russell,Nicholas Latifi,38,17,16,14,21,0.875,False,False,Russell vs Latifi,Veteran
+2022,Alfa Romeo,Valtteri Bottas,Guanyu Zhou,179,0,13,10,179,0.7692307692307693,True,True,Bottas vs Zhou,Veteran
+2022,AlphaTauri,Pierre Gasly,Yuki Tsunoda,86,22,13,8,64,0.6153846153846154,True,True,Gasly vs Tsunoda,Veteran
+2022,Alpine F1 Team,Fernando Alonso,Esteban Ocon,336,89,16,8,247,0.5,True,True,Alonso vs Ocon,Tie
+2022,Aston Martin,Sebastian Vettel,Lance Stroll,280,100,17,9,180,0.5294117647058824,True,True,Vettel vs Stroll,Veteran
+2022,Ferrari,Carlos Sainz,Charles Leclerc,141,81,14,7,60,0.5,True,True,Sainz vs Leclerc,Tie
+2022,Haas F1 Team,Kevin Magnussen,Mick Schumacher,120,22,16,6,98,0.375,True,True,Magnussen vs Schumacher,Less experienced
+2022,McLaren,Daniel Ricciardo,Lando Norris,210,60,18,4,150,0.2222222222222222,True,True,Ricciardo vs Norris,Less experienced
+2022,Mercedes,Lewis Hamilton,George Russell,288,60,20,9,228,0.45,True,True,Hamilton vs Russell,Less experienced
+2022,Red Bull,Sergio Pérez,Max Verstappen,215,141,19,4,74,0.21052631578947367,True,True,Pérez vs Verstappen,Less experienced
+2022,Williams,Nicholas Latifi,Alexander Albon,39,38,14,1,1,0.07142857142857142,True,False,Latifi vs Albon,Less experienced
+2023,Alfa Romeo,Valtteri Bottas,Guanyu Zhou,201,22,17,10,179,0.5882352941176471,False,True,Bottas vs Zhou,Veteran
+2023,AlphaTauri,Yuki Tsunoda,Nyck de Vries,44,1,9,7,43,0.7777777777777778,False,True,Tsunoda vs Vries,Veteran
+2023,Alpine F1 Team,Esteban Ocon,Pierre Gasly,111,108,16,10,3,0.625,False,False,Ocon vs Gasly,Veteran
+2023,Aston Martin,Fernando Alonso,Lance Stroll,358,122,16,14,236,0.875,False,True,Alonso vs Stroll,Veteran
+2023,Ferrari,Carlos Sainz,Charles Leclerc,163,103,16,6,60,0.375,False,True,Sainz vs Leclerc,Less experienced
+2023,Haas F1 Team,Nico Hülkenberg,Kevin Magnussen,184,142,18,10,42,0.5555555555555556,False,True,Hülkenberg vs Magnussen,Veteran
+2023,McLaren,Lando Norris,Oscar Piastri,82,0,18,14,82,0.7777777777777778,False,True,Norris vs Piastri,Veteran
+2023,Mercedes,Lewis Hamilton,George Russell,310,82,18,12,228,0.6666666666666666,False,True,Hamilton vs Russell,Veteran
+2023,Red Bull,Sergio Pérez,Max Verstappen,237,163,20,2,74,0.1,False,True,Pérez vs Verstappen,Less experienced
+2023,Williams,Alexander Albon,Logan Sargeant,59,0,15,15,59,1.0,False,True,Albon vs Sargeant,Veteran
+2024,Alpine F1 Team,Esteban Ocon,Pierre Gasly,133,130,17,9,3,0.5294117647058824,False,False,Ocon vs Gasly,Veteran
+2024,Aston Martin,Fernando Alonso,Lance Stroll,380,144,20,15,236,0.75,False,True,Alonso vs Stroll,Veteran
+2024,Ferrari,Carlos Sainz,Charles Leclerc,185,125,21,8,60,0.38095238095238093,False,True,Sainz vs Leclerc,Less experienced
+2024,Haas F1 Team,Nico Hülkenberg,Kevin Magnussen,206,164,20,16,42,0.8,False,True,Hülkenberg vs Magnussen,Veteran
+2024,McLaren,Lando Norris,Oscar Piastri,104,22,24,16,82,0.6666666666666666,False,True,Norris vs Piastri,Veteran
+2024,Mercedes,Lewis Hamilton,George Russell,332,104,21,8,228,0.38095238095238093,False,True,Hamilton vs Russell,Less experienced
+2024,RB F1 Team,Daniel Ricciardo,Yuki Tsunoda,239,66,14,6,173,0.42857142857142855,False,True,Ricciardo vs Tsunoda,Less experienced
+2024,Red Bull,Sergio Pérez,Max Verstappen,259,185,19,0,74,0.0,False,True,Pérez vs Verstappen,Less experienced
+2024,Sauber,Valtteri Bottas,Guanyu Zhou,223,44,20,12,179,0.6,False,True,Bottas vs Zhou,Veteran
+2024,Williams,Alexander Albon,Logan Sargeant,81,22,10,10,59,1.0,False,True,Albon vs Sargeant,Veteran
+2025,Alpine F1 Team,Pierre Gasly,Franco Colapinto,154,9,16,10,145,0.625,False,True,Gasly vs Colapinto,Veteran
+2025,Aston Martin,Fernando Alonso,Lance Stroll,404,168,17,14,236,0.8235294117647058,False,True,Alonso vs Stroll,Veteran
+2025,Ferrari,Lewis Hamilton,Charles Leclerc,356,149,21,3,207,0.14285714285714285,False,True,Hamilton vs Leclerc,Less experienced
+2025,Haas F1 Team,Esteban Ocon,Oliver Bearman,156,3,20,9,153,0.45,False,True,Ocon vs Bearman,Less experienced
+2025,McLaren,Lando Norris,Oscar Piastri,128,46,22,12,82,0.5454545454545454,False,True,Norris vs Piastri,Veteran
+2025,Mercedes,George Russell,Andrea Kimi Antonelli,128,0,20,17,128,0.85,False,True,Russell vs Antonelli,Veteran
+2025,RB F1 Team,Liam Lawson,Isack Hadjar,11,0,18,7,11,0.3888888888888889,False,False,Lawson vs Hadjar,Less experienced
+2025,Red Bull,Max Verstappen,Yuki Tsunoda,209,90,20,20,119,1.0,False,True,Verstappen vs Tsunoda,Veteran
+2025,Sauber,Nico Hülkenberg,Gabriel Bortoleto,230,0,15,8,230,0.5333333333333333,False,True,Hülkenberg vs Bortoleto,Veteran
+2025,Williams,Carlos Sainz,Alexander Albon,208,105,17,6,103,0.35294117647058826,False,True,Sainz vs Albon,Less experienced
+2026,Alpine F1 Team,Pierre Gasly,Franco Colapinto,178,27,19,11,151,0.5789473684210527,True,True,Gasly vs Colapinto,Veteran
+2026,Aston Martin,Fernando Alonso,Lance Stroll,428,191,7,4,237,0.5714285714285714,True,True,Alonso vs Stroll,Veteran
+2026,Audi,Nico Hülkenberg,Gabriel Bortoleto,254,24,16,10,230,0.625,True,True,Hülkenberg vs Bortoleto,Veteran
+2026,Cadillac F1 Team,Sergio Pérez,Valtteri Bottas,283,247,8,7,36,0.875,True,False,Pérez vs Bottas,Veteran
+2026,Ferrari,Lewis Hamilton,Charles Leclerc,380,173,20,11,207,0.55,True,True,Hamilton vs Leclerc,Veteran
+2026,Haas F1 Team,Esteban Ocon,Oliver Bearman,180,27,14,4,153,0.2857142857142857,True,True,Ocon vs Bearman,Less experienced
+2026,McLaren,Lando Norris,Oscar Piastri,152,70,17,11,82,0.6470588235294118,True,True,Norris vs Piastri,Veteran
+2026,Mercedes,George Russell,Andrea Kimi Antonelli,152,24,21,6,128,0.2857142857142857,True,True,Russell vs Antonelli,Less experienced
+2026,RB F1 Team,Liam Lawson,Arvid Lindblad,35,0,14,11,35,0.7857142857142857,True,False,Lawson vs Lindblad,Veteran
+2026,Red Bull,Max Verstappen,Isack Hadjar,233,24,16,15,209,0.9375,True,True,Verstappen vs Hadjar,Veteran
+2026,Williams,Carlos Sainz,Alexander Albon,232,129,14,7,103,0.5,True,True,Sainz vs Albon,Tie
