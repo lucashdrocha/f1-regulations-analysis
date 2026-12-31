@@ -1,103 +1,103 @@
-ano_mudanca,team_root,team_label,lugares_ganhos,momento,momento_ordem,season,equipa,posicao,points,pontos_pct,vitorias
-2009,alpine,Renault,-4,Before,0,2008,Renault,4,80.0,0.11396011396011396,2
-2009,alpine,Renault,-4,After,1,2009,Renault,8,26.0,0.04040404040404041,0
-2009,aston_martin,Force India,1,Before,0,2008,Force India,10,0.0,0.0,0
-2009,aston_martin,Force India,1,After,1,2009,Force India,9,13.0,0.020202020202020204,0
-2009,audi,BMW Sauber,-3,Before,0,2008,BMW Sauber,3,135.0,0.19230769230769232,1
-2009,audi,BMW Sauber,-3,After,1,2009,BMW Sauber,6,36.0,0.055944055944055944,0
-2009,ferrari,Ferrari,-3,Before,0,2008,Ferrari,1,172.0,0.245014245014245,8
-2009,ferrari,Ferrari,-3,After,1,2009,Ferrari,4,70.0,0.10878010878010878,1
-2009,mclaren,McLaren,-1,Before,0,2008,McLaren,2,151.0,0.2150997150997151,6
-2009,mclaren,McLaren,-1,After,1,2009,McLaren,3,71.0,0.11033411033411034,2
-2009,mercedes,Honda → Brawn,8,Before,0,2008,Honda,9,14.0,0.019943019943019943,0
-2009,mercedes,Honda → Brawn,8,After,1,2009,Brawn,1,172.0,0.26728826728826727,8
-2009,rb,Toro Rosso,-4,Before,0,2008,Toro Rosso,6,39.0,0.05555555555555555,1
-2009,rb,Toro Rosso,-4,After,1,2009,Toro Rosso,10,8.0,0.012432012432012432,0
-2009,red_bull,Red Bull,5,Before,0,2008,Red Bull,7,29.0,0.04131054131054131,0
-2009,red_bull,Red Bull,5,After,1,2009,Red Bull,2,153.5,0.23853923853923853,6
-2009,toyota,Toyota,0,Before,0,2008,Toyota,5,56.0,0.07977207977207977,0
-2009,toyota,Toyota,0,After,1,2009,Toyota,5,59.5,0.09246309246309246,0
-2009,williams,Williams,1,Before,0,2008,Williams,8,26.0,0.037037037037037035,0
-2009,williams,Williams,1,After,1,2009,Williams,7,34.5,0.053613053613053616,0
-2014,alpine,Lotus F1,-4,Before,0,2013,Lotus F1,4,315.0,0.1641479937467431,1
-2014,alpine,Lotus F1,-4,After,1,2014,Lotus F1,8,10.0,0.0049504950495049506,0
-2014,aston_martin,Force India,0,Before,0,2013,Force India,6,77.0,0.040125065138092754,0
-2014,aston_martin,Force India,0,After,1,2014,Force India,6,155.0,0.07673267326732673,0
-2014,audi,Sauber,-3,Before,0,2013,Sauber,7,57.0,0.0297029702970297,0
-2014,audi,Sauber,-3,After,1,2014,Sauber,10,0.0,0.0,0
-2014,caterham,Caterham,0,Before,0,2013,Caterham,11,0.0,0.0,0
-2014,caterham,Caterham,0,After,1,2014,Caterham,11,0.0,0.0,0
-2014,ferrari,Ferrari,-1,Before,0,2013,Ferrari,3,354.0,0.18447107868681606,2
-2014,ferrari,Ferrari,-1,After,1,2014,Ferrari,4,216.0,0.10693069306930693,0
-2014,manor,Marussia,1,Before,0,2013,Marussia,10,0.0,0.0,0
-2014,manor,Marussia,1,After,1,2014,Marussia,9,2.0,0.0009900990099009901,0
-2014,mclaren,McLaren,0,Before,0,2013,McLaren,5,122.0,0.06357477853048463,0
-2014,mclaren,McLaren,0,After,1,2014,McLaren,5,181.0,0.0896039603960396,0
-2014,mercedes,Mercedes,1,Before,0,2013,Mercedes,2,360.0,0.18759770713913496,3
-2014,mercedes,Mercedes,1,After,1,2014,Mercedes,1,701.0,0.347029702970297,16
-2014,rb,Toro Rosso,1,Before,0,2013,Toro Rosso,8,33.0,0.017196456487754037,0
-2014,rb,Toro Rosso,1,After,1,2014,Toro Rosso,7,30.0,0.01485148514851485,0
-2014,red_bull,Red Bull,-1,Before,0,2013,Red Bull,1,596.0,0.310578426263679,13
-2014,red_bull,Red Bull,-1,After,1,2014,Red Bull,2,405.0,0.2004950495049505,3
-2014,williams,Williams,6,Before,0,2013,Williams,9,5.0,0.0026055237102657635,0
-2014,williams,Williams,6,After,1,2014,Williams,3,320.0,0.15841584158415842,0
-2017,alpine,Renault,3,Before,0,2016,Renault,9,8.0,0.003771805752003772,0
-2017,alpine,Renault,3,After,1,2017,Renault,6,57.0,0.02821782178217822,0
-2017,aston_martin,Force India,0,Before,0,2016,Force India,4,173.0,0.08156529938708157,0
-2017,aston_martin,Force India,0,After,1,2017,Force India,4,187.0,0.09257425742574257,0
-2017,audi,Sauber,0,Before,0,2016,Sauber,10,2.0,0.000942951438000943,0
-2017,audi,Sauber,0,After,1,2017,Sauber,10,5.0,0.0024752475247524753,0
-2017,ferrari,Ferrari,1,Before,0,2016,Ferrari,3,398.0,0.18764733616218765,0
-2017,ferrari,Ferrari,1,After,1,2017,Ferrari,2,522.0,0.2584158415841584,5
-2017,haas,Haas F1 Team,0,Before,0,2016,Haas F1 Team,8,29.0,0.013672795851013672,0
-2017,haas,Haas F1 Team,0,After,1,2017,Haas F1 Team,8,47.0,0.023267326732673267,0
-2017,mclaren,McLaren,-3,Before,0,2016,McLaren,6,76.0,0.03583215464403583,0
-2017,mclaren,McLaren,-3,After,1,2017,McLaren,9,30.0,0.01485148514851485,0
-2017,mercedes,Mercedes,0,Before,0,2016,Mercedes,1,765.0,0.3606789250353607,19
-2017,mercedes,Mercedes,0,After,1,2017,Mercedes,1,668.0,0.3306930693069307,12
-2017,rb,Toro Rosso,0,Before,0,2016,Toro Rosso,7,63.0,0.0297029702970297,0
-2017,rb,Toro Rosso,0,After,1,2017,Toro Rosso,7,53.0,0.026237623762376237,0
-2017,red_bull,Red Bull,-1,Before,0,2016,Red Bull,2,468.0,0.22065063649222066,2
-2017,red_bull,Red Bull,-1,After,1,2017,Red Bull,3,368.0,0.18217821782178217,3
-2017,williams,Williams,0,Before,0,2016,Williams,5,138.0,0.06506364922206506,0
-2017,williams,Williams,0,After,1,2017,Williams,5,83.0,0.04108910891089109,0
-2022,alpine,Alpine F1 Team,1,Before,0,2021,Alpine F1 Team,5,155.0,0.07021517553793885,1
-2022,alpine,Alpine F1 Team,1,After,1,2022,Alpine F1 Team,4,173.0,0.07361702127659575,0
-2022,aston_martin,Aston Martin,0,Before,0,2021,Aston Martin,7,77.0,0.03488108720271801,0
-2022,aston_martin,Aston Martin,0,After,1,2022,Aston Martin,7,55.0,0.023404255319148935,0
-2022,audi,Alfa Romeo,3,Before,0,2021,Alfa Romeo,9,13.0,0.005889014722536806,0
-2022,audi,Alfa Romeo,3,After,1,2022,Alfa Romeo,6,55.0,0.023404255319148935,0
-2022,ferrari,Ferrari,1,Before,0,2021,Ferrari,3,323.5,0.1465458663646659,0
-2022,ferrari,Ferrari,1,After,1,2022,Ferrari,2,554.0,0.23574468085106384,4
-2022,haas,Haas F1 Team,2,Before,0,2021,Haas F1 Team,10,0.0,0.0,0
-2022,haas,Haas F1 Team,2,After,1,2022,Haas F1 Team,8,37.0,0.01574468085106383,0
-2022,mclaren,McLaren,-1,Before,0,2021,McLaren,4,275.0,0.1245753114382786,1
-2022,mclaren,McLaren,-1,After,1,2022,McLaren,5,159.0,0.06765957446808511,0
-2022,mercedes,Mercedes,-2,Before,0,2021,Mercedes,1,613.5,0.27791619479048696,9
-2022,mercedes,Mercedes,-2,After,1,2022,Mercedes,3,515.0,0.21914893617021278,1
-2022,rb,AlphaTauri,-3,Before,0,2021,AlphaTauri,6,142.0,0.06432616081540204,0
-2022,rb,AlphaTauri,-3,After,1,2022,AlphaTauri,9,35.0,0.014893617021276596,0
-2022,red_bull,Red Bull,1,Before,0,2021,Red Bull,2,585.5,0.2652321630804077,11
-2022,red_bull,Red Bull,1,After,1,2022,Red Bull,1,759.0,0.3229787234042553,17
-2022,williams,Williams,-2,Before,0,2021,Williams,8,23.0,0.010419026047565118,0
-2022,williams,Williams,-2,After,1,2022,Williams,10,8.0,0.003404255319148936,0
-2026,alpine,Alpine F1 Team,4,Before,0,2025,Alpine F1 Team,10,22.0,0.008333333333333333,0
-2026,alpine,Alpine F1 Team,4,After,1,2026,Alpine F1 Team,6,89.0,0.03505317053958251,0
-2026,aston_martin,Aston Martin,-3,Before,0,2025,Aston Martin,7,89.0,0.033712121212121214,0
-2026,aston_martin,Aston Martin,-3,After,1,2026,Aston Martin,10,7.0,0.0027569909413154787,0
-2026,audi,Sauber → Audi,1,Before,0,2025,Sauber,9,70.0,0.026515151515151516,0
-2026,audi,Sauber → Audi,1,After,1,2026,Audi,8,29.0,0.011421819614021268,0
-2026,ferrari,Ferrari,2,Before,0,2025,Ferrari,4,398.0,0.15075757575757576,0
-2026,ferrari,Ferrari,2,After,1,2026,Ferrari,2,545.0,0.21465143757384797,2
-2026,haas,Haas F1 Team,1,Before,0,2025,Haas F1 Team,8,79.0,0.029924242424242423,0
-2026,haas,Haas F1 Team,1,After,1,2026,Haas F1 Team,7,32.0,0.01260338716029933,0
-2026,mclaren,McLaren,-3,Before,0,2025,McLaren,1,833.0,0.31553030303030305,14
-2026,mclaren,McLaren,-3,After,1,2026,McLaren,4,484.0,0.19062623079952737,3
-2026,mercedes,Mercedes,1,Before,0,2025,Mercedes,2,469.0,0.17765151515151514,2
-2026,mercedes,Mercedes,1,After,1,2026,Mercedes,1,736.0,0.2898779046868846,13
-2026,rb,RB F1 Team,1,Before,0,2025,RB F1 Team,6,92.0,0.03484848484848485,0
-2026,rb,RB F1 Team,1,After,1,2026,RB F1 Team,5,116.0,0.04568727845608507,0
-2026,red_bull,Red Bull,0,Before,0,2025,Red Bull,3,451.0,0.17083333333333334,8
-2026,red_bull,Red Bull,0,After,1,2026,Red Bull,3,485.0,0.19102008664828674,5
-2026,williams,Williams,-4,Before,0,2025,Williams,5,137.0,0.051893939393939395,0
-2026,williams,Williams,-4,After,1,2026,Williams,9,16.0,0.006301693580149665,0
+ano_mudanca,team_root,team_label,lugares_ganhos,direcao,linha,txt_posicao,txt_lugares,txt_pontos,momento,momento_ordem,season,equipa,posicao,points,pontos_pct,vitorias,rotulo
+2009,alpine,Renault,-4,Down,Down 1,P4 → P8,-4 places,11% → 4% of all points,Before,0,2008,Renault,4,80.0,0.11396011396011396,2,4 Renault
+2009,alpine,Renault,-4,Down,Down 1,P4 → P8,-4 places,11% → 4% of all points,After,1,2009,Renault,8,26.0,0.04040404040404041,0,8 Renault
+2009,aston_martin,Force India,1,Up,Up 4,P10 → P9,+1 place,0% → 2% of all points,Before,0,2008,Force India,10,0.0,0.0,0,10 Force India
+2009,aston_martin,Force India,1,Up,Up 4,P10 → P9,+1 place,0% → 2% of all points,After,1,2009,Force India,9,13.0,0.020202020202020204,0,9 Force India
+2009,audi,BMW Sauber,-3,Down,Down 4,P3 → P6,-3 places,19% → 6% of all points,Before,0,2008,BMW Sauber,3,135.0,0.19230769230769232,1,3 BMW Sauber
+2009,audi,BMW Sauber,-3,Down,Down 4,P3 → P6,-3 places,19% → 6% of all points,After,1,2009,BMW Sauber,6,36.0,0.055944055944055944,0,6 BMW Sauber
+2009,ferrari,Ferrari,-3,Down,Down 3,P1 → P4,-3 places,25% → 11% of all points,Before,0,2008,Ferrari,1,172.0,0.245014245014245,8,1 Ferrari
+2009,ferrari,Ferrari,-3,Down,Down 3,P1 → P4,-3 places,25% → 11% of all points,After,1,2009,Ferrari,4,70.0,0.10878010878010878,1,4 Ferrari
+2009,mclaren,McLaren,-1,Down,Down 5,P2 → P3,-1 place,22% → 11% of all points,Before,0,2008,McLaren,2,151.0,0.2150997150997151,6,2 McLaren
+2009,mclaren,McLaren,-1,Down,Down 5,P2 → P3,-1 place,22% → 11% of all points,After,1,2009,McLaren,3,71.0,0.11033411033411034,2,3 McLaren
+2009,mercedes,Honda → Brawn,8,Up,Up 1,P9 → P1,+8 places,2% → 27% of all points,Before,0,2008,Honda,9,14.0,0.019943019943019943,0,9 Honda
+2009,mercedes,Honda → Brawn,8,Up,Up 1,P9 → P1,+8 places,2% → 27% of all points,After,1,2009,Brawn,1,172.0,0.26728826728826727,8,1 Brawn
+2009,rb,Toro Rosso,-4,Down,Down 2,P6 → P10,-4 places,6% → 1% of all points,Before,0,2008,Toro Rosso,6,39.0,0.05555555555555555,1,6 Toro Rosso
+2009,rb,Toro Rosso,-4,Down,Down 2,P6 → P10,-4 places,6% → 1% of all points,After,1,2009,Toro Rosso,10,8.0,0.012432012432012432,0,10 Toro Rosso
+2009,red_bull,Red Bull,5,Up,Up 2,P7 → P2,+5 places,4% → 24% of all points,Before,0,2008,Red Bull,7,29.0,0.04131054131054131,0,7 Red Bull
+2009,red_bull,Red Bull,5,Up,Up 2,P7 → P2,+5 places,4% → 24% of all points,After,1,2009,Red Bull,2,153.5,0.23853923853923853,6,2 Red Bull
+2009,toyota,Toyota,0,Same,Same 1,P5 → P5,Same place,8% → 9% of all points,Before,0,2008,Toyota,5,56.0,0.07977207977207977,0,5 Toyota
+2009,toyota,Toyota,0,Same,Same 1,P5 → P5,Same place,8% → 9% of all points,After,1,2009,Toyota,5,59.5,0.09246309246309246,0,5 Toyota
+2009,williams,Williams,1,Up,Up 3,P8 → P7,+1 place,4% → 5% of all points,Before,0,2008,Williams,8,26.0,0.037037037037037035,0,8 Williams
+2009,williams,Williams,1,Up,Up 3,P8 → P7,+1 place,4% → 5% of all points,After,1,2009,Williams,7,34.5,0.053613053613053616,0,7 Williams
+2014,alpine,Lotus F1,-4,Down,Down 1,P4 → P8,-4 places,16% → 0% of all points,Before,0,2013,Lotus F1,4,315.0,0.1641479937467431,1,4 Lotus F1
+2014,alpine,Lotus F1,-4,Down,Down 1,P4 → P8,-4 places,16% → 0% of all points,After,1,2014,Lotus F1,8,10.0,0.0049504950495049506,0,8 Lotus F1
+2014,aston_martin,Force India,0,Same,Same 2,P6 → P6,Same place,4% → 8% of all points,Before,0,2013,Force India,6,77.0,0.040125065138092754,0,6 Force India
+2014,aston_martin,Force India,0,Same,Same 2,P6 → P6,Same place,4% → 8% of all points,After,1,2014,Force India,6,155.0,0.07673267326732673,0,6 Force India
+2014,audi,Sauber,-3,Down,Down 2,P7 → P10,-3 places,3% → 0% of all points,Before,0,2013,Sauber,7,57.0,0.0297029702970297,0,7 Sauber
+2014,audi,Sauber,-3,Down,Down 2,P7 → P10,-3 places,3% → 0% of all points,After,1,2014,Sauber,10,0.0,0.0,0,10 Sauber
+2014,caterham,Caterham,0,Same,Same 3,P11 → P11,Same place,0% → 0% of all points,Before,0,2013,Caterham,11,0.0,0.0,0,11 Caterham
+2014,caterham,Caterham,0,Same,Same 3,P11 → P11,Same place,0% → 0% of all points,After,1,2014,Caterham,11,0.0,0.0,0,11 Caterham
+2014,ferrari,Ferrari,-1,Down,Down 4,P3 → P4,-1 place,18% → 11% of all points,Before,0,2013,Ferrari,3,354.0,0.18447107868681606,2,3 Ferrari
+2014,ferrari,Ferrari,-1,Down,Down 4,P3 → P4,-1 place,18% → 11% of all points,After,1,2014,Ferrari,4,216.0,0.10693069306930693,0,4 Ferrari
+2014,manor,Marussia,1,Up,Up 4,P10 → P9,+1 place,0% → 0% of all points,Before,0,2013,Marussia,10,0.0,0.0,0,10 Marussia
+2014,manor,Marussia,1,Up,Up 4,P10 → P9,+1 place,0% → 0% of all points,After,1,2014,Marussia,9,2.0,0.0009900990099009901,0,9 Marussia
+2014,mclaren,McLaren,0,Same,Same 1,P5 → P5,Same place,6% → 9% of all points,Before,0,2013,McLaren,5,122.0,0.06357477853048463,0,5 McLaren
+2014,mclaren,McLaren,0,Same,Same 1,P5 → P5,Same place,6% → 9% of all points,After,1,2014,McLaren,5,181.0,0.0896039603960396,0,5 McLaren
+2014,mercedes,Mercedes,1,Up,Up 2,P2 → P1,+1 place,19% → 35% of all points,Before,0,2013,Mercedes,2,360.0,0.18759770713913496,3,2 Mercedes
+2014,mercedes,Mercedes,1,Up,Up 2,P2 → P1,+1 place,19% → 35% of all points,After,1,2014,Mercedes,1,701.0,0.347029702970297,16,1 Mercedes
+2014,rb,Toro Rosso,1,Up,Up 3,P8 → P7,+1 place,2% → 1% of all points,Before,0,2013,Toro Rosso,8,33.0,0.017196456487754037,0,8 Toro Rosso
+2014,rb,Toro Rosso,1,Up,Up 3,P8 → P7,+1 place,2% → 1% of all points,After,1,2014,Toro Rosso,7,30.0,0.01485148514851485,0,7 Toro Rosso
+2014,red_bull,Red Bull,-1,Down,Down 3,P1 → P2,-1 place,31% → 20% of all points,Before,0,2013,Red Bull,1,596.0,0.310578426263679,13,1 Red Bull
+2014,red_bull,Red Bull,-1,Down,Down 3,P1 → P2,-1 place,31% → 20% of all points,After,1,2014,Red Bull,2,405.0,0.2004950495049505,3,2 Red Bull
+2014,williams,Williams,6,Up,Up 1,P9 → P3,+6 places,0% → 16% of all points,Before,0,2013,Williams,9,5.0,0.0026055237102657635,0,9 Williams
+2014,williams,Williams,6,Up,Up 1,P9 → P3,+6 places,0% → 16% of all points,After,1,2014,Williams,3,320.0,0.15841584158415842,0,3 Williams
+2017,alpine,Renault,3,Up,Up 1,P9 → P6,+3 places,0% → 3% of all points,Before,0,2016,Renault,9,8.0,0.003771805752003772,0,9 Renault
+2017,alpine,Renault,3,Up,Up 1,P9 → P6,+3 places,0% → 3% of all points,After,1,2017,Renault,6,57.0,0.02821782178217822,0,6 Renault
+2017,aston_martin,Force India,0,Same,Same 2,P4 → P4,Same place,8% → 9% of all points,Before,0,2016,Force India,4,173.0,0.08156529938708157,0,4 Force India
+2017,aston_martin,Force India,0,Same,Same 2,P4 → P4,Same place,8% → 9% of all points,After,1,2017,Force India,4,187.0,0.09257425742574257,0,4 Force India
+2017,audi,Sauber,0,Same,Same 6,P10 → P10,Same place,0% → 0% of all points,Before,0,2016,Sauber,10,2.0,0.000942951438000943,0,10 Sauber
+2017,audi,Sauber,0,Same,Same 6,P10 → P10,Same place,0% → 0% of all points,After,1,2017,Sauber,10,5.0,0.0024752475247524753,0,10 Sauber
+2017,ferrari,Ferrari,1,Up,Up 2,P3 → P2,+1 place,19% → 26% of all points,Before,0,2016,Ferrari,3,398.0,0.18764733616218765,0,3 Ferrari
+2017,ferrari,Ferrari,1,Up,Up 2,P3 → P2,+1 place,19% → 26% of all points,After,1,2017,Ferrari,2,522.0,0.2584158415841584,5,2 Ferrari
+2017,haas,Haas,0,Same,Same 5,P8 → P8,Same place,1% → 2% of all points,Before,0,2016,Haas,8,29.0,0.013672795851013672,0,8 Haas
+2017,haas,Haas,0,Same,Same 5,P8 → P8,Same place,1% → 2% of all points,After,1,2017,Haas,8,47.0,0.023267326732673267,0,8 Haas
+2017,mclaren,McLaren,-3,Down,Down 1,P6 → P9,-3 places,4% → 1% of all points,Before,0,2016,McLaren,6,76.0,0.03583215464403583,0,6 McLaren
+2017,mclaren,McLaren,-3,Down,Down 1,P6 → P9,-3 places,4% → 1% of all points,After,1,2017,McLaren,9,30.0,0.01485148514851485,0,9 McLaren
+2017,mercedes,Mercedes,0,Same,Same 1,P1 → P1,Same place,36% → 33% of all points,Before,0,2016,Mercedes,1,765.0,0.3606789250353607,19,1 Mercedes
+2017,mercedes,Mercedes,0,Same,Same 1,P1 → P1,Same place,36% → 33% of all points,After,1,2017,Mercedes,1,668.0,0.3306930693069307,12,1 Mercedes
+2017,rb,Toro Rosso,0,Same,Same 4,P7 → P7,Same place,3% → 3% of all points,Before,0,2016,Toro Rosso,7,63.0,0.0297029702970297,0,7 Toro Rosso
+2017,rb,Toro Rosso,0,Same,Same 4,P7 → P7,Same place,3% → 3% of all points,After,1,2017,Toro Rosso,7,53.0,0.026237623762376237,0,7 Toro Rosso
+2017,red_bull,Red Bull,-1,Down,Down 2,P2 → P3,-1 place,22% → 18% of all points,Before,0,2016,Red Bull,2,468.0,0.22065063649222066,2,2 Red Bull
+2017,red_bull,Red Bull,-1,Down,Down 2,P2 → P3,-1 place,22% → 18% of all points,After,1,2017,Red Bull,3,368.0,0.18217821782178217,3,3 Red Bull
+2017,williams,Williams,0,Same,Same 3,P5 → P5,Same place,7% → 4% of all points,Before,0,2016,Williams,5,138.0,0.06506364922206506,0,5 Williams
+2017,williams,Williams,0,Same,Same 3,P5 → P5,Same place,7% → 4% of all points,After,1,2017,Williams,5,83.0,0.04108910891089109,0,5 Williams
+2022,alpine,Alpine,1,Up,Up 5,P5 → P4,+1 place,7% → 7% of all points,Before,0,2021,Alpine,5,155.0,0.07021517553793885,1,5 Alpine
+2022,alpine,Alpine,1,Up,Up 5,P5 → P4,+1 place,7% → 7% of all points,After,1,2022,Alpine,4,173.0,0.07361702127659575,0,4 Alpine
+2022,aston_martin,Aston Martin,0,Same,Same 1,P7 → P7,Same place,3% → 2% of all points,Before,0,2021,Aston Martin,7,77.0,0.03488108720271801,0,7 Aston Martin
+2022,aston_martin,Aston Martin,0,Same,Same 1,P7 → P7,Same place,3% → 2% of all points,After,1,2022,Aston Martin,7,55.0,0.023404255319148935,0,7 Aston Martin
+2022,audi,Alfa Romeo,3,Up,Up 1,P9 → P6,+3 places,1% → 2% of all points,Before,0,2021,Alfa Romeo,9,13.0,0.005889014722536806,0,9 Alfa Romeo
+2022,audi,Alfa Romeo,3,Up,Up 1,P9 → P6,+3 places,1% → 2% of all points,After,1,2022,Alfa Romeo,6,55.0,0.023404255319148935,0,6 Alfa Romeo
+2022,ferrari,Ferrari,1,Up,Up 4,P3 → P2,+1 place,15% → 24% of all points,Before,0,2021,Ferrari,3,323.5,0.1465458663646659,0,3 Ferrari
+2022,ferrari,Ferrari,1,Up,Up 4,P3 → P2,+1 place,15% → 24% of all points,After,1,2022,Ferrari,2,554.0,0.23574468085106384,4,2 Ferrari
+2022,haas,Haas,2,Up,Up 2,P10 → P8,+2 places,0% → 2% of all points,Before,0,2021,Haas,10,0.0,0.0,0,10 Haas
+2022,haas,Haas,2,Up,Up 2,P10 → P8,+2 places,0% → 2% of all points,After,1,2022,Haas,8,37.0,0.01574468085106383,0,8 Haas
+2022,mclaren,McLaren,-1,Down,Down 4,P4 → P5,-1 place,12% → 7% of all points,Before,0,2021,McLaren,4,275.0,0.1245753114382786,1,4 McLaren
+2022,mclaren,McLaren,-1,Down,Down 4,P4 → P5,-1 place,12% → 7% of all points,After,1,2022,McLaren,5,159.0,0.06765957446808511,0,5 McLaren
+2022,mercedes,Mercedes,-2,Down,Down 2,P1 → P3,-2 places,28% → 22% of all points,Before,0,2021,Mercedes,1,613.5,0.27791619479048696,9,1 Mercedes
+2022,mercedes,Mercedes,-2,Down,Down 2,P1 → P3,-2 places,28% → 22% of all points,After,1,2022,Mercedes,3,515.0,0.21914893617021278,1,3 Mercedes
+2022,rb,AlphaTauri,-3,Down,Down 1,P6 → P9,-3 places,6% → 1% of all points,Before,0,2021,AlphaTauri,6,142.0,0.06432616081540204,0,6 AlphaTauri
+2022,rb,AlphaTauri,-3,Down,Down 1,P6 → P9,-3 places,6% → 1% of all points,After,1,2022,AlphaTauri,9,35.0,0.014893617021276596,0,9 AlphaTauri
+2022,red_bull,Red Bull,1,Up,Up 3,P2 → P1,+1 place,27% → 32% of all points,Before,0,2021,Red Bull,2,585.5,0.2652321630804077,11,2 Red Bull
+2022,red_bull,Red Bull,1,Up,Up 3,P2 → P1,+1 place,27% → 32% of all points,After,1,2022,Red Bull,1,759.0,0.3229787234042553,17,1 Red Bull
+2022,williams,Williams,-2,Down,Down 3,P8 → P10,-2 places,1% → 0% of all points,Before,0,2021,Williams,8,23.0,0.010419026047565118,0,8 Williams
+2022,williams,Williams,-2,Down,Down 3,P8 → P10,-2 places,1% → 0% of all points,After,1,2022,Williams,10,8.0,0.003404255319148936,0,10 Williams
+2026,alpine,Alpine,4,Up,Up 1,P10 → P6,+4 places,1% → 4% of all points,Before,0,2025,Alpine,10,22.0,0.008333333333333333,0,10 Alpine
+2026,alpine,Alpine,4,Up,Up 1,P10 → P6,+4 places,1% → 4% of all points,After,1,2026,Alpine,6,89.0,0.03505317053958251,0,6 Alpine
+2026,aston_martin,Aston Martin,-3,Down,Down 3,P7 → P10,-3 places,3% → 0% of all points,Before,0,2025,Aston Martin,7,89.0,0.033712121212121214,0,7 Aston Martin
+2026,aston_martin,Aston Martin,-3,Down,Down 3,P7 → P10,-3 places,3% → 0% of all points,After,1,2026,Aston Martin,10,7.0,0.0027569909413154787,0,10 Aston Martin
+2026,audi,Sauber → Audi,1,Up,Up 6,P9 → P8,+1 place,3% → 1% of all points,Before,0,2025,Sauber,9,70.0,0.026515151515151516,0,9 Sauber
+2026,audi,Sauber → Audi,1,Up,Up 6,P9 → P8,+1 place,3% → 1% of all points,After,1,2026,Audi,8,29.0,0.011421819614021268,0,8 Audi
+2026,ferrari,Ferrari,2,Up,Up 2,P4 → P2,+2 places,15% → 21% of all points,Before,0,2025,Ferrari,4,398.0,0.15075757575757576,0,4 Ferrari
+2026,ferrari,Ferrari,2,Up,Up 2,P4 → P2,+2 places,15% → 21% of all points,After,1,2026,Ferrari,2,545.0,0.21465143757384797,2,2 Ferrari
+2026,haas,Haas,1,Up,Up 5,P8 → P7,+1 place,3% → 1% of all points,Before,0,2025,Haas,8,79.0,0.029924242424242423,0,8 Haas
+2026,haas,Haas,1,Up,Up 5,P8 → P7,+1 place,3% → 1% of all points,After,1,2026,Haas,7,32.0,0.01260338716029933,0,7 Haas
+2026,mclaren,McLaren,-3,Down,Down 2,P1 → P4,-3 places,32% → 19% of all points,Before,0,2025,McLaren,1,833.0,0.31553030303030305,14,1 McLaren
+2026,mclaren,McLaren,-3,Down,Down 2,P1 → P4,-3 places,32% → 19% of all points,After,1,2026,McLaren,4,484.0,0.19062623079952737,3,4 McLaren
+2026,mercedes,Mercedes,1,Up,Up 3,P2 → P1,+1 place,18% → 29% of all points,Before,0,2025,Mercedes,2,469.0,0.17765151515151514,2,2 Mercedes
+2026,mercedes,Mercedes,1,Up,Up 3,P2 → P1,+1 place,18% → 29% of all points,After,1,2026,Mercedes,1,736.0,0.2898779046868846,13,1 Mercedes
+2026,rb,RB,1,Up,Up 4,P6 → P5,+1 place,3% → 5% of all points,Before,0,2025,RB,6,92.0,0.03484848484848485,0,6 RB
+2026,rb,RB,1,Up,Up 4,P6 → P5,+1 place,3% → 5% of all points,After,1,2026,RB,5,116.0,0.04568727845608507,0,5 RB
+2026,red_bull,Red Bull,0,Same,Same 1,P3 → P3,Same place,17% → 19% of all points,Before,0,2025,Red Bull,3,451.0,0.17083333333333334,8,3 Red Bull
+2026,red_bull,Red Bull,0,Same,Same 1,P3 → P3,Same place,17% → 19% of all points,After,1,2026,Red Bull,3,485.0,0.19102008664828674,5,3 Red Bull
+2026,williams,Williams,-4,Down,Down 1,P5 → P9,-4 places,5% → 1% of all points,Before,0,2025,Williams,5,137.0,0.051893939393939395,0,5 Williams
+2026,williams,Williams,-4,Down,Down 1,P5 → P9,-4 places,5% → 1% of all points,After,1,2026,Williams,9,16.0,0.006301693580149665,0,9 Williams
